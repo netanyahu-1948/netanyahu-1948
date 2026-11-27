@@ -1,16 +1,19 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**netanyahu-1948/netanyahu-1948** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0038b8&height=130&section=header"/>
 
-Here are some ideas to get you started:
+<h1>מדינת ישראל &nbsp;│&nbsp; State of Israel 🇮🇱</h1>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="400" src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Animated_Flag_of_Israel.gif"/>
+
+---
+
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=25&pause=1000&color=3478F6&center=true&vCenter=true&width=700&lines=עם+ישראל+חי+│+Am+Yisrael+Chai;History+│+Culture+│+Heritage"/>
+
+---
+
+### ✡ מדינת ישראל │ State of Israel — 1948 ✡
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0038b8&height=130&section=footer"/>
+
+</div>
